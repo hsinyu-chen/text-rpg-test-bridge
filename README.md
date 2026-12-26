@@ -63,3 +63,7 @@ The app-facing WebSocket at `/app` (same port) is unaffected — it carries no t
 The MCP tool surface and the WebSocket frame contract are the source of truth in
 [`Program.cs`](Program.cs); the app-side client lives in the TextRPG repo at
 `src/app/core/services/dev/bridge.service.ts`.
+
+## License
+
+[MIT](LICENSE)
